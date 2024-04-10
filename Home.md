@@ -1,3 +1,3 @@
-# Welcome to the atlanticFleet wiki!
+# atlanticFleet Wiki
 
 - [Meeting Notes](Meeting-Notes)
