@@ -3,7 +3,7 @@
 # Resources
 
 - "Atlantic Fleet" R&D Discord Server
-- Atlantic Fleet Pirate Chain Discord Announcement
+- [Atlantic Fleet Pirate Chain Discord Announcement](https://discord.com/channels/512188534111862784/1226947005209772152)
 - [Projects Kanban board](https://github.com/orgs/atlanticFleet/projects/2/views/1)
 - [Meeting Notes](Meeting-Notes)
 
