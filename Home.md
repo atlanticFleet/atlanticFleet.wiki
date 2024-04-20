@@ -12,3 +12,8 @@
 - [Cryptocurrency Checkout](https://cryptocurrencycheckout.com/) - Fee-free crypto payment processing
 - [Cryptocurrency Checkout integration guides for popular shopping cart services](https://cryptocurrencycheckout.com/guides) - ie. Shopify
 - [PiratePay API for headless Treasure Chest](https://cryptocurrencycheckout.com/guides/piratepay#Why_Use_PiratePay) - Permissionless payment processing to allow merchants to accept Pirate Chain crypto
+
+# Advocacy
+
+- [Advertisements](Advertisements)
+
