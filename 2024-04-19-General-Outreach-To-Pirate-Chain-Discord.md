@@ -4,6 +4,7 @@
 
 # Atlantic R&D Fleet 🦜 🏴‍☠️
 
+
 - Do you love monetary privacy/anonymity and see the unique power of Pirate Chain cryptocurrency?
 - Do you have dev skills and want to get into cryptocurrency?
 - Do you have a vision of how to improve Pirate Chain or make anything about it more efficient?
