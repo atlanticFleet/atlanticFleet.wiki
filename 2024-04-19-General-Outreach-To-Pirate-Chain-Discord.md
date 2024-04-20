@@ -2,7 +2,7 @@
 
 ---
 
-# Ahoy, from the Atlantic R&D Fleet!
+# Atlantic R&D Fleet 🦜 🏴‍☠️
 
 - Do you love monetary privacy/anonymity and see the unique power of Pirate Chain cryptocurrency?
 - Do you have dev skills and want to get into cryptocurrency?
