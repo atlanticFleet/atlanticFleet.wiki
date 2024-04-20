@@ -8,7 +8,7 @@
 
 If so, the Atlantic R&D Fleet needs YOU 👉️ 🏴‍☠️ 👈️
 
-We have a dedicated Discord server and Github org. Through those we have resources like a Kanban-style project tracker, a wiki, chat and voice channels... all ready to assist you in getting your project from ideation to completion in a collaborative environment.
+We have a dedicated Discord server and Github org. Through those we have resources like a Kanban-style project tracker, a wiki, chat and voice channels... all ready to assist you in getting your project from ideation to completion in a friendly, collaborative environment.
 
 Here is just a sample of some of the project ideas currently being bandied about:
 
