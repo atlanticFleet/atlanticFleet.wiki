@@ -1,7 +1,8 @@
 # 2024-04-19 - General Outreach To Pirate Chain Discord
 
+- Do you love monetary privacy/anonymity and see the unique power of Pirate Chain cryptocurrency?
 - Do you have dev skills and want to get into cryptocurrency?
-- Do you have a vision of how to improve Pirate Chain?
+- Do you have a vision of how to improve Pirate Chain or make anything about it more efficient?
 - Is there a feature you wish Pirate Chain had, but doesn't?
 - Do you have non-dev, but related skills that you wish had a productive outlet?
 
